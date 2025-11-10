@@ -1,0 +1,15 @@
+{
+  "validUser": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "invalidUser": {
+    "username": "invalid_user",
+    "password": "wrong_password"
+  },
+  "checkoutInfo": {
+    "firstName": "João",
+    "lastName": "Silva",
+    "postalCode": "12345678"
+  }
+}
